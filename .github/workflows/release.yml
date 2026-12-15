@@ -1,0 +1,42 @@
+name: Publish Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout tag
+        uses: actions/checkout@v4
+
+      - name: Verify SHA-256 of w3-launcher.exe
+        run: |
+          ACTUAL=$(sha256sum release/w3-launcher.exe | awk '{print $1}')
+          EXPECTED=$(jq -r '.sha256' release/latest.json)
+          echo "Actual:   $ACTUAL"
+          echo "Expected: $EXPECTED"
+          if [ "$ACTUAL" != "$EXPECTED" ]; then
+            echo "SHA-256 mismatch!" >&2
+            exit 1
+          fi
+
+      - name: Create or update GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" release/w3-launcher.exe release/latest.json --clobber
+            gh release edit "$TAG" --title "W3-Launcher $TAG" --notes-file release/RELEASE_NOTES.md --latest
+          else
+            gh release create "$TAG" release/w3-launcher.exe release/latest.json \
+              --title "W3-Launcher $TAG" \
+              --notes-file release/RELEASE_NOTES.md \
+              --latest
+          fi
