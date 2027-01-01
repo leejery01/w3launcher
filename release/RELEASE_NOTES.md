@@ -1,10 +1,10 @@
-## W3-Launcher v0.2.0
+## W3-Launcher v0.2.1
 
-Ho tro tu dong cap nhat (Auto-Update SHA-256), hien thi phong dang choi va toi uu giao dien
+Chan mo trung 2 cua so (Single-Instance), nut tai truoc map & chong tai trung, ho tro host seed nhieu phong va noi tai map quan net
 
 ### Kiem tra toan ven (SHA-256)
 ```text
-7944deb7fe3850f45c43b6d7c7ef751c5c6d8b424506bcca1b112f669bbb058b  w3-launcher.exe
+ccefda0a85ccf9e6765e9918194c53868c5845e5ea914d7fe653e4746ace45db  w3-launcher.exe
 ```
 
 ### Huong dan nhanh
