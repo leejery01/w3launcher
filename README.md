@@ -2,10 +2,10 @@
 
 Cong cu ket noi phong choi mang LAN cong dong — **1 file duy nhat**, tu dong cap nhat (xac thuc SHA-256), chong rot mang (GProxy++).
 
-## Tai ban moi nhat (v0.2.1)
+## Tai ban moi nhat (v0.2.2)
 
 - **[Tai xuong w3-launcher.exe (Ban moi nhat)](https://github.com/leejery01/w3launcher/releases/latest/download/w3-launcher.exe)**
-- SHA-256 (`v0.2.1`): `ccefda0a85ccf9e6765e9918194c53868c5845e5ea914d7fe653e4746ace45db`
+- SHA-256 (`v0.2.2`): `6fdc0adb1d37ef985a7aa6303d80003636dc13640d043f27acb7ffdae79cb874`
 
 ## Huong dan su dung
 1. Tai file `w3-launcher.exe` va chay truc tiep (khong can giai nen hay cai dat).

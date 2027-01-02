@@ -1,10 +1,10 @@
-## W3-Launcher v0.2.1
+## W3-Launcher v0.2.2
 
-Chan mo trung 2 cua so (Single-Instance), nut tai truoc map & chong tai trung, ho tro host seed nhieu phong va noi tai map quan net
+Tu dong dong phong cu khi chu phong sang phong khac choi
 
 ### Kiem tra toan ven (SHA-256)
 ```text
-ccefda0a85ccf9e6765e9918194c53868c5845e5ea914d7fe653e4746ace45db  w3-launcher.exe
+6fdc0adb1d37ef985a7aa6303d80003636dc13640d043f27acb7ffdae79cb874  w3-launcher.exe
 ```
 
 ### Huong dan nhanh

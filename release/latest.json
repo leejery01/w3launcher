@@ -1,7 +1,7 @@
 {
-    "version":  "0.2.1",
+    "version":  "0.2.2",
     "min_version":  "0.1.0",
     "download_url":  "https://github.com/leejery01/w3launcher/releases/latest/download/w3-launcher.exe",
-    "sha256":  "ccefda0a85ccf9e6765e9918194c53868c5845e5ea914d7fe653e4746ace45db",
-    "notes":  "Chan mo trung 2 cua so (Single-Instance), nut tai truoc map \u0026 chong tai trung, ho tro host seed nhieu phong va noi tai map quan net"
+    "sha256":  "6fdc0adb1d37ef985a7aa6303d80003636dc13640d043f27acb7ffdae79cb874",
+    "notes":  "Tu dong dong phong cu khi chu phong sang phong khac choi"
 }
